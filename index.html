@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Anas, a Computer Science student building web projects.">
+  <title>Anas | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top">Anas</a>
+    <button id="menu-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle menu">Menu</button>
+    <nav aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div>
+        <h1>Hi, I'm Anas. I build things for the web.</h1>
+        <p>Computer Science student learning software engineering by shipping small, useful projects.</p>
+        <a class="btn" href="#projects">See my projects</a>
+      </div>
+      <img src="images/avatar.svg" alt="Illustration of Anas, a student developer, in a blue shirt on a dark background" width="220" height="220">
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I study Computer Science and Software Engineering at Mansoura University and New Mansoura University in Egypt. My current courses include Software Engineering, Computer Organization and Architecture, and Information System Security. I enjoy turning course concepts into practical tools, and this portfolio is built with HTML, CSS, and JavaScript with help from Microsoft Copilot.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="code">Coding</button>
+      </div>
+      <div class="grid">
+        <article class="card" data-type="web">
+          <h3>Portfolio website</h3>
+          <p>This site: semantic HTML, responsive CSS, and JavaScript interactions.</p>
+          <a href="#top">View site</a>
+        </article>
+        <article class="card" data-type="code">
+          <h3>Rally committee tracker</h3>
+          <p>Google Sheets that track bonus, minus, total, and the reason for each member, built for the Operations and Incubators committees.</p>
+        </article>
+        <article class="card" data-type="web">
+          <h3>Information System Security study guide</h3>
+          <p>An offline HTML study guide with lecture explanations, per-lecture revision, and a practice exam with a separate answer key.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git and GitHub</li><li>Google Sheets</li><li>UML and software design</li><li>Computer architecture</li><li>Information security basics</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button class="btn" type="submit">Send message</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Anas. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+</body>
+</html>
